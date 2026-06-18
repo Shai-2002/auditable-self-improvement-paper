@@ -1,0 +1,31 @@
+cff-version: 1.2.0
+message: "If you use this work, please cite it as below."
+title: "Auditable Self-Improvement on One Commodity Host"
+type: report
+authors:
+  - given-names: Shai
+    family-names: Vignesh
+    orcid: "https://orcid.org/0009-0001-0861-7385"
+    affiliation: "Independent Researcher"
+abstract: >-
+  A self-improving agentic system on a single commodity host (Mac Mini M4, 32 GB)
+  whose safety rests on a frozen evaluator the self-modifying change cannot edit and
+  an earned-autonomy dial held at propose-only. Reports honest negative results from
+  an evaluation rail empowered to reject three plausible-but-useless retrieval upgrades.
+keywords:
+  - self-improving agents
+  - LLM agents
+  - retrieval-augmented generation
+  - AI safety
+  - reward hacking
+  - frozen evaluator
+  - single-host
+license: CC-BY-4.0
+version: "1.0"
+date-released: "2026-06-18"
+doi: "10.5281/zenodo.20749065"
+identifiers:
+  - type: doi
+    value: "10.5281/zenodo.20749065"
+    description: Zenodo archival record (DOI)
+url: "https://doi.org/10.5281/zenodo.20749065"

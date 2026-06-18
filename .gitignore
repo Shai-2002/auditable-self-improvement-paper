@@ -1,0 +1,9 @@
+# Never commit secrets or local artifacts
+.env
+.env.*
+*.pem
+*.key
+*_token*
+*deposit_ids*
+.DS_Store
+._*
